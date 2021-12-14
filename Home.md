@@ -17,11 +17,11 @@ _Let us make italic_
 1.  > check
 1.   nu3
 
-![my photo](https://github.com/Narendergitaccount/my-markdown/issues/2#issue-1079533664)
+
 ***
 ***
 
 
 
 For Image
-![My photo](https://github.com/Narendergitaccount/my-markdown/issues/2#issue-1079533664)
+![my photo](https://github.com/Narendergitaccount/my-markdown.git)
