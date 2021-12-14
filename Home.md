@@ -24,4 +24,4 @@ _Let us make italic_
 
 
 For Image
-![my photo](https://github.com/Narendergitaccount/my-markdown.git)
+![my photo](https://github.com/Narendergitaccount/my-markdown/blob/main/_M8A9738.JPG)
