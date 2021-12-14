@@ -1,4 +1,4 @@
-![My Photo](https://github.com/Narendergitaccount/my-markdown/issues/1#issue-1079530452)# Here is my first Heading
+# Here is my first Heading
 ## Now, second Heading
 ### Finally the third one
 
@@ -16,9 +16,12 @@ _Let us make italic_
 1. nu1. 
 1.  > check
 1.   nu3
+
+![my photo](https://github.com/Narendergitaccount/my-markdown/issues/2#issue-1079533664)
 ***
 ***
 
 
 
 For Image
+![My photo](https://github.com/Narendergitaccount/my-markdown/issues/2#issue-1079533664)
